@@ -8,6 +8,7 @@ Latex
 Latex_*
 build
 literature
+.claude
 
 # CMake
 build/
