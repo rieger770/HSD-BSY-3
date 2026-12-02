@@ -1,0 +1,66 @@
+========== Test 1: Beispiel aus der Angabe ==========
+Suche main.c in testtree/workspace:
+testtree/workspace/.hidden/main.c
+testtree/workspace/CodeLite/State/main.c
+testtree/workspace/CodeLite/FindEntry/main.c
+testtree/workspace/gcc/TestMake/main.c
+testtree/workspace/gcc/TestMake/TestHeader/main.c
+testtree/workspace/gcc/c_test_prog/Uebung2/main.c
+testtree/workspace/gcc/c_test_prog/main.c
+
+Suche main.c in testtree/workspace/gcc:
+testtree/workspace/gcc/TestMake/main.c
+testtree/workspace/gcc/TestMake/TestHeader/main.c
+testtree/workspace/gcc/c_test_prog/Uebung2/main.c
+testtree/workspace/gcc/c_test_prog/main.c
+
+========== Test 2: Andere Datei ==========
+Suche state.c in testtree/workspace:
+testtree/workspace/CodeLite/State/state.c
+
+Suche state.c in testtree/workspace/gcc:
+
+========== Test 3: Datei existiert nicht ==========
+Suche linus.c in testtree/workspace:
+
+Suche linus.c in testtree/workspace/gcc:
+
+========== Test 4: RemoveDirectory, Reihenfolge bleibt erhalten ==========
+File path must not be longer than 127 chars!
+Suche x.txt in testtree/c:
+testtree/c/x.txt
+
+========== Test 5: RemoveDirectory mit nicht vorhandenem Verzeichnis ==========
+Directory testtree/gibtsnicht not found!
+========== Test 6: RemoveAll ==========
+Directory list is empty!
+========== Test 7: Verzeichnis doppelt hinzufuegen ==========
+Suche main.c in testtree/workspace/gcc/TestMake:
+testtree/workspace/gcc/TestMake/main.c
+testtree/workspace/gcc/TestMake/TestHeader/main.c
+
+Suche main.c in testtree/workspace/gcc/TestMake:
+testtree/workspace/gcc/TestMake/main.c
+testtree/workspace/gcc/TestMake/TestHeader/main.c
+
+========== Test 8: RemoveDirectory entfernt nur ein Vorkommen ==========
+Suche main.c in testtree/workspace/gcc/TestMake:
+testtree/workspace/gcc/TestMake/main.c
+testtree/workspace/gcc/TestMake/TestHeader/main.c
+
+========== Test 9: Mehr als 10 Verzeichnisse ==========
+Cannot add more than 10 directories!
+========== Test 10: Nicht existierendes Verzeichnis ==========
+Suche main.c in testtree/gibtsnicht:
+testtree/gibtsnicht: No such file or directory
+
+========== Test 11: Leere Liste ==========
+Directory list is empty!
+Directory list is empty!
+========== Test 12: Ungueltige Parameter ==========
+Invalid directory!
+Invalid directory!
+Invalid file name!
+Invalid file name!
+========== Test 13: Pfad zu lang ==========
+File path must not be longer than 127 chars!
